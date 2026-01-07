@@ -1,0 +1,11 @@
+{
+  "name": "ia-fluxo-automatizado",
+  "version": "1.0.0",
+  "description": "Exemplo de fluxo de trabalho automatizado com IA e GitHub Actions",
+  "scripts": {
+    "test": "jest"
+  },
+  "devDependencies": {
+    "jest": "^29.0.0"
+  }
+}
